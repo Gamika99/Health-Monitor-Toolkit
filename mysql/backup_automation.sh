@@ -70,4 +70,3 @@ echo -e "========================================="
 
 # Optional: Upload to cloud (S3, etc.) - Add your cloud upload logic here
 # aws s3 cp $BACKUP_FILE s3://your-bucket/backups/
-EOF

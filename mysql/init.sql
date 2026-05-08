@@ -51,4 +51,3 @@ INSERT INTO payments (ride_id, amount, payment_method, payment_status) VALUES
 (1, 350.00, 'card', 'completed'),
 (2, 520.00, 'wallet', 'pending'),
 (3, 750.00, 'cash', 'completed');
-EOF

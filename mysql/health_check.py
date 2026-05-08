@@ -138,4 +138,3 @@ class MySQLHealthChecker:
 if __name__ == "__main__":
     checker = MySQLHealthChecker()
     checker.run_health_check()
-EOF
